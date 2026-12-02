@@ -1,6 +1,6 @@
 # Agree-or-Ask (AoA)
 
-Code for *When Is Information Seeking Enough? An Agreement-Based Stopping Rule for Text-Only Agentic LLMs on Visual Questions*.
+Code for [*When Is Information Seeking Enough? An Agreement-Based Stopping Rule for Text-Only Agentic LLMs on Visual Questions*](https://arxiv.org/abs/2612.01097).
 
 ![Overview of AoA](assets/figure1_overview.png)
 
